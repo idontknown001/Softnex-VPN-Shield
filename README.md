@@ -1,6 +1,6 @@
  <div align="center">
 
-  <img width="1774" height="887" alt="SX Shield_ Electric Blue VPN Banner" src="https://github.com/user-attachments/assets/36f43251-8680-4fcb-872e-ab3d9bfbe806" />
+<img width="1983" height="793" alt="SOFTNEX Shield VPN Banner" src="https://github.com/user-attachments/assets/0a08212c-7c06-4235-930f-6ea811bedc36" />
 
   <br><br>
   <h1>Softnex VPN Shield</h1>
