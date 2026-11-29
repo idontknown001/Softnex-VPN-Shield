@@ -30,7 +30,7 @@
 
   <br>
 
-  <p><sub>Only download SOFTNEX Shield from official SOFTNEX sources.</sub></p>
+  <p><sub>Only download Softnex VPN Shield from official SOFTNEX sources.</sub></p>
 
   <p>© SOFTNEX Digital Store. All rights reserved.</p>
 
