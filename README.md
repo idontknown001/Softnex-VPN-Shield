@@ -11,7 +11,7 @@
   <br>
 
   <h2>
-    <a href="https://github.com/idontknown001/Softnex-VPN-Shield/releases/tag/latest">
+    <a href="https://github.com/idontknown001/Softnex-VPN-Shield/releases/tag/v1.0.1">
       ⬇ Download for Windows
     </a>
   </h2>
